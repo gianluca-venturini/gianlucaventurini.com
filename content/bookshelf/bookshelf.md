@@ -202,5 +202,7 @@ book:
     author: Paul Graham
   - title: The Great Gatsby
     author: F. Scott Fitzgerald
+  - title: Brave New World
+    author: Aldous Huxley
 ---
 
