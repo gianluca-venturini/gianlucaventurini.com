@@ -200,5 +200,7 @@ book:
     author: Arthur R. Kroeber
   - title: Hackers & Painters
     author: Paul Graham
+  - title: The Great Gatsby
+    author: F. Scott Fitzgerald
 ---
 
